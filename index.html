@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="quiz-container">
+      <header>
+        <h1>Secure Quiz</h1>
+        <div class="info">
+          <span id="username">Student: <span id="userNameDisplay"></span></span>
+          <span id="timer">Time: 1:00</span>
+          <span id="violations">Violations: 0</span>
+        </div>
+      </header>
+
+      <main id="quiz">
+        <div class="question-box">
+          <p id="question-text">Loading question...</p>
+          <div id="choices" class="choices"></div>
+        </div>
+
+        <div class="controls">
+          <button id="prevBtn" class="secondary">Previous</button>
+          <button id="nextBtn">Next</button>
+          <button id="submitBtn" class="danger">Submit</button>
+        </div>
+
+        <p class="warning" id="warningArea"></p>
+      </main>
+
+      <section id="result" class="hidden">
+        <h2>Exam Submitted</h2>
+        <p id="resultText"></p>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
